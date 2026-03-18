@@ -54,7 +54,7 @@ group :test do
   gem "selenium-webdriver"
 end
 
-gem "vite_rails", "~> 3.0"
+gem "vite_rails", "~> 3.10"
 gem "devise", "~> 5.0"
 gem "friendly_id", "~> 5.6"
 gem "sidekiq", "~> 8.1"
